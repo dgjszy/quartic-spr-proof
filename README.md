@@ -1,7 +1,7 @@
 # Quartic SPR Proof
 
 > [!NOTE]
-> Development and maintenance have moved to [RobustSPR](https://github.com/dgjszy/RobustSPR) (private, access required).
+> Development and maintenance have moved to [RobustSPR](https://github.com/dgjszy/RobustSPR).
 
 [简体中文](README.zh-CN.md)
 
